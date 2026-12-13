@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fortim - Ceará</title>
+
+    <style>
+        /* CONFIGURAÇÕES GERAIS */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f7fa;
+            color: #2f5d85;
+        }
+
+        /* MENU */
+        header {
+            background-color: #123b5d;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        nav {
+            background-color: #d9edf7;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            text-align: center;
+            padding: 14px 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #123b5d;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #e89b42;
+        }
+
+        /* BANNER PRINCIPAL */
+        .banner {
+            background-color: #6da9cf;
+            text-align: center;
+            padding: 60px 20px;
+            color: white;
+        }
+
+        .banner h2 {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .banner p {
+            font-size: 20px;
+        }
+
+        /* CONTEÚDO */
+        section {
+            background-color: white;
+            margin: 25px;
+            padding: 30px;
+            border-radius: 15px;
+        }
+
+        section h2 {
+            color: #164e78;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #b8dcec;
+            padding-bottom: 10px;
+        }
+
+        section p {
+            font-size: 17px;
+            line-height: 1.8;
+            text-align: justify;
+        }
+
+        /* IMAGEM */
+        .foto-fortim {
+            width: 100%;
+            max-height: 400px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin: 15px 0;
+        }
+
+        /* LUGARES */
+        .lugares {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .card {
+            background-color: #e4f2fa;
+            padding: 20px;
+            border-radius: 12px;
+            flex: 1 1 200px;
+            text-align: center;
+        }
+
+        .card h3 {
+            color: #164e78;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 15px;
+            text-align: center;
+        }
+
+        /* CURIOSIDADES */
+        ul {
+            padding-left: 25px;
+        }
+
+        li {
+            margin: 12px 0;
+            line-height: 1.6;
+        }
+
+        /* RODAPÉ */
+        footer {
+            background-color: #123b5d;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 30px;
+        }
+
+        footer p {
+            margin: 8px;
+        }
+
+        /* INSTAGRAM */
+        footer a {
+            color: #f5c16c;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+        <h1>Fortim - Ceará</h1>
+        <p>Conheça as belezas do litoral cearense</p>
+    </header>
+
+    <!-- MENU -->
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#historia">História</a>
+        <a href="#turismo">Turismo</a>
+        <a href="#curiosidades">Curiosidades</a>
+    </nav>
+
+    <!-- BANNER -->
+    <div class="banner">
+        <h2>Bem-vindo a Fortim!</h2>
+        <p>Um lugar de praias, natureza e tranquilidade.</p>
+    </div>
+
+    <!-- SOBRE A CIDADE -->
+    <section id="sobre">
+        <h2>Sobre Fortim</h2>
+
+        <img class="foto-fortim"
+        src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Pontal%20do%20maceio.JPG"
+        alt="Praia do Pontal de Maceió em Fortim">
+
+        <p>
+            Fortim é um município localizado no litoral leste do Ceará.
+            A cidade é conhecida por suas belas praias, paisagens
+            naturais, coqueiros, rios e pelo clima tranquilo.
+            Fortim é um destino procurado por turistas que desejam
+            descansar, conhecer a natureza e aproveitar o litoral.
+        </p>
+    </section>
+
+    <!-- HISTÓRIA -->
+    <section id="historia">
+        <h2>História de Fortim</h2>
+
+        <p>
+            A história de Fortim está ligada à ocupação do litoral
+            cearense e à construção do Forte de São Lourenço,
+            em 1603. O local foi utilizado durante antigas
+            expedições e teve importância na história da região.
+            Fortim tornou-se município em 1992, após sua
+            emancipação política.
+        </p>
+    </section>
+
+    <!-- TURISMO -->
+    <section id="turismo">
+        <h2>Principais lugares turísticos</h2>
+
+        <div class="lugares">
+
+            <div class="card">
+                <h3>Pontal de Maceió</h3>
+                <p>
+                    Uma praia muito conhecida, com areia,
+                    mar, coqueiros e paisagens bonitas.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Canto da Barra</h3>
+                <p>
+                    Um lugar especial para apreciar a natureza
+                    e as paisagens da região.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Rio Jaguaribe</h3>
+                <p>
+                    Um importante rio que faz parte da paisagem
+                    e da história de Fortim.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Praia da Barraduna</h3>
+                <p>
+                    Uma região litorânea que se destaca
+                    por suas belezas naturais.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CURIOSIDADES -->
+    <section id="curiosidades">
+        <h2>Curiosidades sobre Fortim</h2>
+
+        <ul>
+            <li>Fortim fica no litoral leste do Ceará.</li>
+            <li>A cidade é conhecida por suas praias e paisagens.</li>
+            <li>O turismo é importante para a economia local.</li>
+            <li>A pesca faz parte da cultura da população.</li>
+            <li>Fortim possui paisagens de rios, mar e manguezais.</li>
+        </ul>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p><strong>Fortim - Ceará</strong></p>
+        <p>Um pedacinho especial do litoral brasileiro.</p>
+        <p>Desenvolvido em HTML e CSS.</p>
+
+        <p>
+            Instagram oficial:
+            <a href="https://www.instagram.com/governodefortim/"
+               target="_blank"
+               rel="noopener noreferrer">
+                @governodefortim
+            </a>
+        </p>
+    </footer>
+
+</body>
+</html>
